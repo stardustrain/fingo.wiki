@@ -8,7 +8,7 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 > 요청 : GET<br>
 > url : /api/movie/boxoffice_list/<br>
 > return data form<br>
-> ```json
+> ```
 [
   {
     "code": [영화 ID],
