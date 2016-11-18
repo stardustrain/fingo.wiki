@@ -28,7 +28,7 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 > 배우와 감독이 다수일 경우, 해당 data가 배열 형태로 return 됩니다.<br><br>
 > 요청 : GET<br>
 > url : /api/movie/moviedetail/[영화 ID]/<br><br>
-> return data form<br>
+> return data form : <br>
 > ```
 {
   "code": [영화 ID],
