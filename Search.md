@@ -6,7 +6,7 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 ### 2. API
 #### Boxoffice List
 > 영화 정보를 담은 json data가 배열 형태로 return 됩니다.<br><br>
-> 요청 : GET<br>
+> 요청 : **GET**<br>
 > url : /api/movie/boxoffice_list/<br><br>
 > return data form : <br>
 > ```
@@ -26,7 +26,7 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 
 #### MovieDetail
 > 배우와 감독이 다수일 경우, 해당 data가 배열 형태로 return 됩니다.<br><br>
-> 요청 : GET<br>
+> 요청 : **GET**<br>
 > url : /api/movie/moviedetail/[영화 ID]/<br><br>
 > return data form : <br>
 > ```
@@ -75,5 +75,5 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 #### Movie Search
 > return되는 형태는 위의 Movie Detail과 같습니다.<br>
 > 현재는 영화 제목만 검색합니다.<br><br>
-> 요청 : GET<br>
+> 요청 : **GET**<br>
 > url : /api/movie/search/?q=[검색어]<br>
