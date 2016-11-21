@@ -10,7 +10,8 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 > url : /api/movie/boxoffice_list/<br><br>
 > return data form : <br>
 > ```
-[
+{
+ "data": [
   {
     "code": [영화 ID],
     "title": [영화 제목],
@@ -21,7 +22,8 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
     "first_run_date": [개봉일],
     "nation_code": [국가]
   }
-]
+ ]
+}
 >
 
 #### Movie Detail
