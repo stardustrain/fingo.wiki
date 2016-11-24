@@ -13,6 +13,7 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 {
  "data": [
   {
+    "rank": [영화 순위]
     "code": [영화 ID],
     "title": [영화 제목],
     "genre": [영화 장르],
