@@ -28,7 +28,7 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
 >
 
 #### Movie Detail
-> 배우와 감독이 다수일 경우, 해당 data가 배열 형태로 return 됩니다.<br><br>
+> 배우와 감독, comment가 다수일 경우, 해당 data가 배열 형태로 return 됩니다.<br><br>
 > 요청 : **GET**<br>
 > url : /api/movie/moviedetail/[영화 ID]/<br><br>
 > return data form : <br>
@@ -68,6 +68,13 @@ team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 �
       "stiicut_img": [스틸컷 5]
     }
   ],
+  "comment": [
+    "user": {
+      "email": [user 이메일],
+      "nickname": [user nickname]
+   },
+   "comment": [user comment]
+  ]
   "score": [영화 평점],
   "viewer": [누적 관객수],
   "first_run_date": [영화 개봉일],
